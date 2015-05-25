@@ -1,0 +1,7 @@
+Welcome to the cagelet wiki!
+
+Here is the code I wrote (and much I found on internet) to have a CAPTCHA generator.
+
+There are already many captcha generators, however usually you are not able to specify which text you want to captcha on.
+
+Here you can.
