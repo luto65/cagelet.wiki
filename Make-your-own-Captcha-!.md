@@ -7,7 +7,7 @@ In this pages I've build
    `java -cp Cagele.jar org.toldo.CageleApp`
 
 * a JNLP startup 
-    [CageleApp](https://github.com/luto65/cagelet/blob/master/dist/launch.jnlp)   
+    [CageleApp](http://www.derrettungsring.de/Cagelet/launch.jnlp)   
 
 The core of the work, however, has not been done by myself. Therefore the name of this page: CAGElet.
 
